@@ -12,7 +12,6 @@ The group sought to experimentally determine the Rydberg constant for hydrogen a
 * Hydrogen Gas and Helium Spectrum Tubes
 
 ## Experimental Setup
-A spectrum tube is placed in the power supply and excited to emit visible light. The emission is passed through the collimator side of the spectrometer which then passes through the diffraction grating and is observed through the telescope.
-'/n'
+A spectrum tube is placed in the power supply and excited to emit visible light. The emission is passed through the collimator side of the spectrometer which then passes through the diffraction grating and is observed through the telescope.<br/>
 (Insert picture here)
  
