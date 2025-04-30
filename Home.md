@@ -6,12 +6,13 @@ The group sought to experimentally determine the Rydberg constant for hydrogen a
 
 # Methods
 ## Equipment
-Griffin Spectrometer XFT-600-S`br`
-Spectrum Tube Power Supply Model SP200
-600 lines/mm Diffraction Grating
-Hydrogen Gas and Helium Spectrum Tubes
+* Griffin Spectrometer XFT-600-S
+* Spectrum Tube Power Supply Model SP200
+* 600 lines/mm Diffraction Grating
+* Hydrogen Gas and Helium Spectrum Tubes
 
 ## Experimental Setup
 A spectrum tube is placed in the power supply and excited to emit visible light. The emission is passed through the collimator side of the spectrometer which then passes through the diffraction grating and is observed through the telescope.
+'/n'
 (Insert picture here)
  
