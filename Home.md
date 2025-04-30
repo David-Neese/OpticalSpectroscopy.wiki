@@ -13,5 +13,5 @@ The group sought to experimentally determine the Rydberg constant for hydrogen a
 
 ## Experimental Setup
 A spectrum tube is placed in the power supply and excited to emit visible light. The emission is passed through the collimator side of the spectrometer which then passes through the diffraction grating and is observed through the telescope.<br/>
-(Insert picture here)
- 
+![Screenshot 2025-04-30 at 17-27-23 Mail - Neese David Henry Christopher - Outlook](https://github.com/user-attachments/assets/f03a23a8-a73c-4623-9d56-380f2346c21a)<br/>
+The figure above is an example of the experimental setup. The data are observed through the telescope, closest to the camera, after passing through the collimator, further from the camera. The black box in the background is the power supply for the spectrum tubes. In the middle of the spectrometer, on the table, is the diffraction grating. The angles are measured using the scale on the spectrometer table.
