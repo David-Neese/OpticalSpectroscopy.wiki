@@ -26,6 +26,7 @@ The measured wavelengths are substituted into the Rydberg formula:<br/>
 Where R is the Rydberg constant, Z is the number of protons, the atomic number, and n1 and n2 are principle quantum numbers. To measure the angle of diffraction, θ, the group had to obtain a Vernier scale reading for the undeflected beam, the zero-point reading. The angle of diffraction = |θ - θ0| where θ is the measured angle and θ0 is the zero-point.
 
 # Results
+The tables below show the data obtained with the spectrometer. The value, n, is the index of refraction, λ, the wavelength, n2, the principle quantum number, and R, the calculated Rydberg constant. For each value, the Balmer series is used, both in hydrogen and helium.
 ## Hydrogen Data
 | Angle (Degrees)	| n		| λ (nm)			| n2	| R(m^-1)				|
 |-------------------|-------|-------------------|-------|-----------------------|
