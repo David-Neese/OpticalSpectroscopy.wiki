@@ -52,6 +52,15 @@ The tables below show the data obtained with the spectrometer. The value, n, is 
 | 51.3				| 2		| 650.489 ± 0.455	| 3		| 11068600.4 ± 7738.5	|
 | 59.8				| 3		| 480.249 ± 0.244	| 4		| 11105357.2 ± 5640.4	|
 
+---Mean---<br/>
+10838605.1
+
+---Standard Deviation---<br/>
+279988.7
+
+---Standard Error---<br/>
+93329.6
+
 ## Helium Data
 | Angle (Degrees)	| n		| λ (nm)			| n2	| R(m^-1)				|
 |-------------------|-------|-------------------|-------|-----------------------|
@@ -77,6 +86,15 @@ The tables below show the data obtained with the spectrometer. The value, n, is 
 | 45.6				| 2		| 595.513 ± 0.509	| 3	    | 48361666.4+/-41328.7	|
 | 54.7				| 3		| 453.500 ± 0.280	| 4	    | 47041481.7+/-29066.0  |
 | 54.9				| 3		| 454.619 ± 0.279	| 4	    | 46925789.6+/-28780.5  |
+
+---Mean---<br/>
+44691046.5
+
+---Standard Deviation---<br/>
+2564719.4
+
+---Standard Error---<br/>
+546800.0
 
 # Discussion
 https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=He+I&output_type=0&low_w=388&upp_w=710&unit=1&de=0&plot_out=0&I_scale_type=1&format=0&line_out=0&en_unit=0&output=0&page_size=15&show_obs_wl=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on&submit=Retrieve+Data
