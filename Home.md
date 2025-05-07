@@ -38,7 +38,7 @@ Trial 2:
 
 
 # Results
-The tables below show the data obtained with the spectrometer. The value, n, is the index of refraction, λ, the wavelength, n2, the principle quantum number, and R, the calculated Rydberg constant. For each value, the Balmer series is used, both in hydrogen and helium. The Error propagation was computed using a python script: ErrorAnalysis.py<br/>
+The tables below show the data obtained with the spectrometer. The value, n, is the index of refraction, λ, the wavelength, n2, the principle quantum number, and R, the calculated Rydberg constant. For each value, the Balmer series is used, both in hydrogen and helium. The Error propagation was computed using a python script: [ErrorAnalysis.py](https://github.com/David-Neese/OpticalSpectroscopy/blob/main/AnalysisCode/ErrorAnalysis.py)<br/>
 This script used the uncertainties and statistics libraries to compute the uncertainties for each data point as well as the mean, standard deviation, and standard error.
 ## Hydrogen Data
 | Angle (Degrees)	| n		| λ (nm)			| n2	| R(m^-1)				|
