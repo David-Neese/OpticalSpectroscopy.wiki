@@ -113,15 +113,21 @@ This change makes each series clearer.
 
 ## Hydrogen Series
 ![Hcircled](https://github.com/user-attachments/assets/d9f0249f-90d6-4e60-8933-7928e834f586)
-When looking at the Hydrogen series, two lines are significantly out of place (circled). Only the Balmer series of Hydrogen should be observed. These wavelengths should be approximately 656.3, 486.1, 434.0, and 410.2 nm. While it appears that our experimental wavelengths are a bit less, they generally correlate, except for the circled wavelengths at ~455 nm. The correlating wavelengths each have a corresponding upper energy level. 
+When looking at the Hydrogen series, two lines are significantly out of place (circled). Only the Balmer series of Hydrogen should be observed. These wavelengths should be approximately 656.3, 486.1, 434.0, and 410.2 nm. While it appears that our experimental wavelengths are a bit less, they generally correlate, except for the circled wavelengths at ~455 nm. The correlating wavelengths each have a corresponding upper energy state. 
 
 Spectrum with two lines removed: 
 ![Hrem](https://github.com/user-attachments/assets/06b976f4-214e-47d9-8531-3b78b71abe3a)
 The Rydberg Constant calculated with these lines is **11,137,351 m^-1** with an error in the mean of **72,328**. Comparing this to the actual value of **10,973,731**, our experimental value has a **1.49%** error. 
 
 ## Helium Series
+![Hecirc](https://github.com/user-attachments/assets/dd7c49a3-ee9c-4f55-bb12-61b000e9fc9d)
+The first step with Helium is identifying which lines correspond to each energy state. Some lines have angular momentum quantum values not equal to zero, which the Bohr model does not support. Removing these values should get a more accurate Rydberg Constant value. 
+
+Spectrum with lines removed: 
+![Herem](https://github.com/user-attachments/assets/98c03552-eb16-469e-a289-aa3292f0de77)
+The Rydberg Constant calculated with these lines is **10,656,501 m^-1** with an error in the mean of **333,575**. Comparing this to the actual value of **10,973,731**, our experimental value has a **2.89%** error. 
 
 # Conclusion
-As expected, the Rydberg constant for helium is approximately four times larger than that of hydrogen. This is due to the squared atomic number term present in the Rydberg formula. Interestingly, many visible spectra of helium fall into the Balmer series, as was the case with hydrogen.
+Our group found a Rydberg Constant value of 11,137,351 m^-1 from Hydrogen and 10,656,501 m^-1 from Helium. The Hydrogen constant has a 1.49% error and the Helium constant has a 2.89% error. The Rydberg constant value for Helium has a 4.31% error from our experiment Hydrogen Rydberg constant. 
 
 While evaluating the data, the group experienced firsthand the shortcomings of the Bohr model when applied to a more complicated quantum mechanical system. With the addition of a second electron, the model of the atom becomes astronomically more complicated due to the myriad of possible interactions introduced to the system. The Bohr model of the atom does not take into account quantum numbers other than the principle quantum number. Because of this, determining the Rydberg constant for helium requires a degree of approximation and fails to account for the complicated nature of the helium atom. However, like the original Rydberg constant for hydrogen, our result empirically represents the series we observed.
