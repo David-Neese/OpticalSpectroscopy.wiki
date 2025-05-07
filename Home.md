@@ -100,18 +100,18 @@ The [NIST Atomic Spectra Database](https://physics.nist.gov/cgi-bin/ASD/lines1.p
 
 It is worth noting, that the Rydberg equation is meant to be applied to atoms with a single valence electron, similar to hydrogen. It was originally the group's plan to demonstrate this effect, evaluating a sodium sample, however, due to our inability to access a sample, we elected to explore the Bohr model beyond its intended uses, instead applying the model to helium to observe and highlight the incongruence.
 
-##Raw Spectral Series
+## Raw Spectral Series
 When the data is converted to wavelengths, we get the resulting spectral series:
 ![Raw Spectrums](https://github.com/user-attachments/assets/af36447a-30c2-4298-8c17-f4e966885200)
 
-##Adjusting Zero-point Angle
+## Adjusting Zero-point Angle
 Looking at the series, there appears to be a systematic error. As the Index of Refraction increases, the wavelengths that should be equivalent consistently shift in one direction. This corresponds to an error in our zero-point angle (where we measured the center of our diffractions). The Hydrogen lines shift left and the Helium lines shift right because they were measured on different sides--Hydrogen was measured with the left emissions while Helium was measured with the right emissions. 
 
 This systematic error can be corrected in analysis by adjusting the zero-point angle so that the equivalent wavelength lines for each index of refraction are closer together. The zero-point angle was changed from 56.0 to 55.8 degrees: 
 ![download](https://github.com/user-attachments/assets/b78735dc-8ce0-455b-8e4f-734492a3ff28)
 This change makes each series clearer.
 
-##Hydrogen Series
+## Hydrogen Series
 
 
 # Conclusion
