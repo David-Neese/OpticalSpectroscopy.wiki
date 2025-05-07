@@ -39,7 +39,7 @@ Trial 2:
 The tables below show the data obtained with the spectrometer. The angle is reported after being adjusted to the scale of the spectrometer. The value, n, is the index of refraction, λ, the wavelength, n2, the principle quantum number, and R, the calculated Rydberg constant. For each value, the Balmer series is used, both in hydrogen and helium. The Error propagation was computed using a python script: [ErrorAnalysis.py](https://github.com/David-Neese/OpticalSpectroscopy/blob/main/AnalysisCode/ErrorAnalysis.py)<br/>
 This script used the uncertainties and statistics libraries to compute the uncertainties for each data point as well as the mean, standard deviation, and standard error.
 ## Hydrogen Data
-| Angle (Degrees)	| n		| λ (nm)			| n2	| R(m^-1)				|
+| Angle (Degrees)	| Index of Refraction		| λ (nm)			| n2	| R(m^-1)				|
 |-------------------|-------|-------------------|-------|-----------------------|
 | 14.6				| 1		| 420.200 ± 1.408	| 6		| 10709195.8 ± 35878.1 	|
 | 15.1				| 1		| 434.261 ± 1.405	| 5		| 10965535.9 ± 35465.2	|
@@ -99,6 +99,9 @@ This script used the uncertainties and statistics libraries to compute the uncer
 The [NIST Atomic Spectra Database](https://physics.nist.gov/cgi-bin/ASD/lines1.plspectra=He+I&output_type=0&low_w=388&upp_w=710&unit=1&de=0&plot_out=0&I_scale_type=1&format=0&line_out=0&en_unit=0&output=0&page_size=15&show_obs_wl=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on&submit=Retrieve+Data) was used to supply information about the principle quantum numbers for the helium data above. The group evaluated the known visible wavelengths for specific transitions of helium, noting the appropriate principle quantum numbers as they would be used in the Bohr model, to calculate a Rydberg constant for helium. 
 
 It is worth noting, that the Rydberg equation is meant to be applied to atoms with a single valence electron, similar to hydrogen. It was originally the group's plan to demonstrate this effect, evaluating a sodium sample, however, due to our inability to access a sample, we elected to explore the Bohr model beyond its intended uses, instead applying the model to helium to observe and highlight the incongruence.
+
+When the data is converted to wavelengths, we get the resulting spectral series:
+
 
 # Conclusion
 As expected, the Rydberg constant for helium is approximately four times larger than that of hydrogen. This is due to the squared atomic number term present in the Rydberg formula. Interestingly, many visible spectra of helium fall into the Balmer series, as was the case with hydrogen.
