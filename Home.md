@@ -104,3 +104,5 @@ It is worth noting, that the Rydberg equation is meant to be applied to atoms wi
 
 # Conclusion
 As expected, the Rydberg constant for helium is approximately four times larger than that of hydrogen. This is due to the squared atomic number term present in the Rydberg formula. Interestingly, many visible spectra of helium fall into the Balmer series, as was the case with hydrogen.
+
+While evaluating the data, the group experienced firsthand the shortcomings of the Bohr model when applied to a more complicated quantum mechanical system. With the addition of a second electron, the model of the atom becomes astronomically more complicated due to the myriad of possible interactions introduced to the system. The Bohr model of the atom does not take into account quantum numbers other than the principle quantum number. Because of this, determining the Rydberg constant for helium requires a degree of approximation and fails to account for the complicated nature of the helium atom. However, like the original Rydberg constant for hydrogen, our result empirically represents the series we observed.
