@@ -113,11 +113,13 @@ This change makes each series clearer.
 
 ## Hydrogen Series
 ![Hcircled](https://github.com/user-attachments/assets/d9f0249f-90d6-4e60-8933-7928e834f586)
-When looking at the Hydrogen series, two lines are significantly out of place (circled). Only the Balmer series of Hydrogen should be observed. These wavelengths should be approximately 656.3, 486.1, 434.0, and 410.2 nm. While it appears that our experimental wavelengths are a bit less, they generally correlate, except for the circled wavelengths at ~455 nm. 
+When looking at the Hydrogen series, two lines are significantly out of place (circled). Only the Balmer series of Hydrogen should be observed. These wavelengths should be approximately 656.3, 486.1, 434.0, and 410.2 nm. While it appears that our experimental wavelengths are a bit less, they generally correlate, except for the circled wavelengths at ~455 nm. The correlating wavelengths each have a corresponding upper energy level. 
 
 Spectrum with two lines removed: 
 ![Hrem](https://github.com/user-attachments/assets/06b976f4-214e-47d9-8531-3b78b71abe3a)
-The Rydberg Constant calculated with these lines is 
+The Rydberg Constant calculated with these lines is **11,137,351 m^-1** with an error in the mean of **72,328**. Comparing this to the actual value of **10,973,731**, our experimental value has a **1.49%** error. 
+
+## Helium Series
 
 # Conclusion
 As expected, the Rydberg constant for helium is approximately four times larger than that of hydrogen. This is due to the squared atomic number term present in the Rydberg formula. Interestingly, many visible spectra of helium fall into the Balmer series, as was the case with hydrogen.
