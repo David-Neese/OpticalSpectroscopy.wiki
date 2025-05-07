@@ -103,4 +103,4 @@ The [NIST Atomic Spectra Database](https://physics.nist.gov/cgi-bin/ASD/lines1.p
 It is worth noting, that the Rydberg equation is meant to be applied to atoms with a single valence electron, similar to hydrogen. It was originally the group's plan to demonstrate this effect, evaluating a sodium sample, however, due to our inability to access a sample, we elected to explore the Bohr model beyond it's intended uses, instead applying the model to helium to observe and highlight the incongruence.
 
 # Conclusion
-As expected, the Rydberg constant for helium is approximately four times larger than that of hydrogen. This is due to the squared atomic number term present in the Rydberg formula.
+As expected, the Rydberg constant for helium is approximately four times larger than that of hydrogen. This is due to the squared atomic number term present in the Rydberg formula. Interestingly, many visible spectra of helium fall into the Balmer series, as was the case with hydrogen.
