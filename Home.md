@@ -25,7 +25,7 @@ The measured wavelengths are substituted into the Rydberg formula:<br/>
 ![Screenshot 2025-04-30 at 17-54-32 Rydberg formula - Wikipedia](https://github.com/user-attachments/assets/117bf984-16a6-4c63-8cd9-86219e3c2464)<br/>
 Where R is the Rydberg constant, Z is the number of protons, the atomic number, and n1 and n2 are principle quantum numbers. 
 
-# Zero-Point Calculation
+## Zero-Point Calculation
 To measure the angle of diffraction, θ, the group had to obtain a Vernier scale reading for the undeflected beam, the zero-point reading. The angle of diffraction = |θ - θ0| where θ is the measured angle and θ0 is the zero-point.
 
 In order to ensure accurate readings, the group tested the angle of the diffraction grating. This was done by observing the angle of the same spectral band on each side of the spectrometer's scale, ensuring that the angle was the same on both sides.
