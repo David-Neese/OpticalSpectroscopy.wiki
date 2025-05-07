@@ -61,7 +61,7 @@ This script used the uncertainties and statistics libraries to compute the uncer
 93329.6
 
 ## Helium Data
-| Angle (Degrees)	| n		| λ (nm)			| n2	| R(m^-1)				|
+| Angle (Degrees)	| Index of Refraction		| λ (nm)			| n2	| R(m^-1)				|
 |-------------------|-------|-------------------|-------|-----------------------|
 | 13.6				| 1		| 391.982 ± 1.414	| 8	    | 43539425.0+/-157053.8	|
 | 14.0				| 1		| 403.284 ± 1.412	| 5	    | 47231302.2+/-165312.7	|
